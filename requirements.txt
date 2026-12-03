@@ -1,0 +1,23 @@
+<<<<<<< HEAD
+
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+yfinance
+jupyter
+ipykernel
+streamlit
+=======
+
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+yfinance
+jupyter
+ipykernel
+streamlit
+>>>>>>> 0eea42f42ae5e9c112d274c3d9bdd8300220d2d9
